@@ -4,4 +4,4 @@ The following are a list of common errors associated with the CN1-FileChooser li
 
 === error: Provisioning profile "MyApp Profile" doesn't include the com.apple.developer.icloud-services entitlement. 
 
-This error occurs if either you haven't set up your App ID to use iCloud, or you haven't associated the app with any iCloud containers.  See <<iOS-Setup.asciidoc#,iOS Setup Instructions>> for details on setting configuring your app for iCloud support.
+This error occurs if either you haven't set up your App ID to use iCloud, or you haven't associated the app with any iCloud containers.  See <<iOS-Setup#,iOS Setup Instructions>> for details on setting configuring your app for iCloud support.
