@@ -1,3 +1,34 @@
 The CN1 Filechooser library uses iCloud on iOS to allow selecting documents from the cloud.  You will need to ensure that your app ID has iCloud support enabled, and that you have set up at least one iCloud container for the app to use.
 
+Steps:
+
+1. Log into your https://developer.apple.com[Apple developer] account.  Then click on "Certificates, IDs & Profiles in the menu on the left:
++
+image::images/Image-120219-061130.451.png[Apple developer menu.  Select the Certificates, IDS, & Profiles option]
+2. Under the "Identifiers" section, click "App IDs"
++
+image::images/Image-120219-061414.873.png[Select App IDs]
+3. Click on the row with your app's ID.  It should expand to show more information about the app.
++
+image::images/Image-120219-061629.011.png[]
++
+Notice the "iCloud" row.  It will probably say "Disabled" in both columns if this is your first time through.  Ideally, however, we want it to be "Enabled":
++
+image::images/Image-120219-061754.636.png[]
+4. Scroll down and click on the "Edit" button
++
+image::images/Image-120219-061828.170.png[]
++
+This will show a form to change the settings.
+5. Scroll down to the iCloud section, and ensure that it is enabled (i.e the left checkbox is checked), and under "Compatability", you have selected "Include CloudKit support (requires Xcode 6).  It should look like the following:
++
+image::images/Image-120219-062042.785.png[]
+6. Click the "Edit" button on the right.  This will prompt you to set up a container.  You need to have at least one container selected.  The settings for the OCR.net app look like:
++
+image::images/Image-120219-062159.881.png[]
++
+Your settings should look similar.
++
+Click the "Continue" button and follow the the prompts to save your changes.
+7. After you have enabed iCloud support, you'll need to regenerate your provisioning profile.  Return to the certificate wizard to generate a new provisioning profile for your app.
 
